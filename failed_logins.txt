@@ -1,0 +1,2 @@
+Failed login attempts:
+2026-01-28T19:09:25.042467+05:30 eshana-sharma-VMware-Virtual-Platform sudo: eshana-sharma : TTY=pts/0 ; PWD=/home/eshana-sharma ; USER=root ; COMMAND=/usr/bin/grep 'Failed password' /var/log/auth.log
